@@ -4,8 +4,6 @@
 OsdagBridge-Project-Management once the Epic type exists. Its issues are then linked as sub-issues.
 Owner, dates and target release are left for the leads to set.
 
-Format for the import script: each epic starts with `## EP-xx · Title`, then one `Fields:` line,
-then the issue body.
 
 ---
 
