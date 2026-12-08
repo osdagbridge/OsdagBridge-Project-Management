@@ -6,5 +6,3 @@ How we plan, track, verify and release our work on OsdagBridge.
 - **Board:** [github.com/orgs/osdagbridge/projects/3](https://github.com/orgs/osdagbridge/projects/3)
 
 Questions go to your Team Lead.
-
-*Nishi Kant Mandal*
